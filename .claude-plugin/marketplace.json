@@ -1,0 +1,16 @@
+{
+  "name": "dep-guard",
+  "owner": { "name": "Gabriel Zavelinski" },
+  "metadata": { "description": "Marketplace hosting the dep-guard plugin." },
+  "plugins": [
+    {
+      "name": "dep-guard",
+      "description": "Verify a package/module/API actually exists before adding it: catches hallucinated dependencies and typosquats (slopsquatting) before they reach the lockfile.",
+      "version": "0.1.0",
+      "author": { "name": "Gabriel Zavelinski" },
+      "source": "./",
+      "category": "security",
+      "homepage": "https://github.com/Zavelinski/dep-guard"
+    }
+  ]
+}

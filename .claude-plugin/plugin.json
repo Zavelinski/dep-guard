@@ -1,0 +1,10 @@
+{
+  "name": "dep-guard",
+  "version": "0.1.0",
+  "description": "Verify a package/module/API actually exists before adding it: catches hallucinated dependencies and typosquats (slopsquatting) before they reach the lockfile.",
+  "author": { "name": "Gabriel Zavelinski" },
+  "homepage": "https://github.com/Zavelinski/dep-guard",
+  "repository": "https://github.com/Zavelinski/dep-guard",
+  "license": "MIT",
+  "keywords": ["claude-code","claude-code-skill","claude-code-plugin","claude","anthropic","ai-agents","security","supply-chain","slopsquatting","dependencies","skill"]
+}
